@@ -62,6 +62,10 @@ updates signed with it. If it leaks, anyone who can serve the appcast can push a
 3. Watch the *Release* workflow. When it finishes, open the draft release on GitHub, review the notes,
    and click **Publish**.
 
+4. Homebrew: the [0sahil/homebrew-tap](https://github.com/0sahil/homebrew-tap) cask bumps itself within
+   ~6 hours of publishing (its *Bump wickbar* workflow reads the latest release and its `.dmg.sha256`).
+   To do it right away: `gh workflow run bump-wickbar.yml -R 0sahil/homebrew-tap`.
+
 To rebuild an existing tag: Actions › Release › *Run workflow* with the tag name.
 
 ## Updates (Sparkle)

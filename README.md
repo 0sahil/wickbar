@@ -35,7 +35,13 @@ Instead of keeping a terminal tab open per server (`npm run dev`, `tailscale ser
 
 ## Install
 
-Download `Wickbar-<version>.dmg` from the [latest release](https://github.com/0sahil/wickbar/releases/latest),
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask 0sahil/tap/wickbar
+```
+
+Or download `Wickbar-<version>.dmg` from the [latest release](https://github.com/0sahil/wickbar/releases/latest),
 open it, and drag Wickbar into Applications (a `.zip` is attached too). Releases are signed with a Developer ID and notarized by Apple,
 so they open without Gatekeeper warnings. Then click the flame in the menu bar.
 
